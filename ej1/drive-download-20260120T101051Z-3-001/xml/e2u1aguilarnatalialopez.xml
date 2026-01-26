@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<? xml-model href="e2u1aguilarnatalialopez.xsd" type="aplication/xml" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<!DOCTYPE revistaEldenRing [
+	<!ELEMENT revistaEldenRing (guerrero+) >
+	<!ATTLIST revistaEldenRing edicion pcdata #REQUIRED>
+	<!ATTLIST revistaEldenRing año cdata #REQUIRED>
+	<!ATTLIST revistaEldenRing tema pcdata #REQUIRED>
+	
+	<!ELEMENT guerrero (nombre,raza,habilidades)>
+	<!ATTLIST  guerrero codigo cdata #REQUIRED>
+	<!ATTLIST  guerrero clase pcdata #REQUIRED>
+	<!ATTLIST  guerrero nivel cdata #REQUIRED>
+	<!ATTLIST  guerrero armaprincipal pcdata #REQUIRED>
+	<!ELEMENT nombre (#PCDATA)>
+	<!ELEMENT raza (#PCDATA)>
+	
+	<!ELEMENT habilidades (habilidad+)>
+	<!ELEMENT habilidad (#PCDATA)>
+	<!ATTLIST habilidad tipo pcdata #REQUIRED>
+	<!ATTLIST habilidad poder cdata #REQUIRED>
+
+]>
+
+<revistaEldenRing edicion="Vol.3" año="2025" tema="Guerreros">
+
+	<guerrero codigo="G001" clase="Samurai" nivel="99" armaPrincipal="katana">
+		<nombre>Ranni</nombre>
+		<raza>Humano</raza>
+		
+		<habilidades>
+		
+		<habilidad tipo="magia" poder="85">Luz lunar</habilidad>
+		<habilidad tipo="combate" poder="92">Corte rápido</habilidad>
+		
+		</habilidades>
+	</guerrero>
+	
+	<guerrero codigo="G002" clase="Caballero" nivel="85" armaPrincipal="espadaLarga">
+		<nombre>Godrick</nombre>
+		<raza>Semidiós</raza>
+		
+		<habilidades>
+		
+			<habilidad tipo="combate" poder="95">Golpe divino</habilidad>
+			
+		</habilidades>
+	</guerrero>
+	
+</revistaEldenRing>

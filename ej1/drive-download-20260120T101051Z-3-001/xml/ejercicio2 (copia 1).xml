@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<pedido codigo="001">
+	<cliente categoria="particular">
+		<nombre> pedro </nombre>
+		<telefono>999004455 </telefono>
+		<>email>usuario@gmail.com </email>
+	</cliente>
+	
+	<cliente categoria="empresa">
+		<nombre> pedro </nombre>
+		<telefono>999004455 </telefono>
+		<>email>usuario@gmail.com </email>
+	</cliente>
+	
+	<productos >
+		<producto tipo ="hardware " >
+			<nombre>paco</nombre>
+			<cantidad>3</cantidad>
+			<precio>40</precio>
+		</producto>
+		
+		<producto tipo ="software " >
+			<nombre>paco</nombre>
+			<cantidad>3</cantidad>
+			<precio>40</precio>
+		</producto>
+		
+		<envio metodo="express">
+			<direccion>calle rosales n5</direccion>
+			<ciudad>palma del rio</ciudad>
+			<codigoPostal>14508</codigoPostal>
+		</envio>
+		
+		<envio metodo="express">
+			<direccion>calle rosales n5</direccion>
+			<ciudad>palma del rio</ciudad>
+			<codigoPostal>14508</codigoPostal>
+		</envio>
+		
+	</productos>
+	
+</pedido>
+

@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8"> 
+    <title style="text-align: center;">Mi Mini-Panel de Películas de Navidad</title>
+    
+    <style>
+        body { font-family: sans-serif; margin: 0; padding: 0; }
+        .nav-link-btn {
+            background-color: #f0f0f0; color: #333; padding: 8px 15px;
+            border: 1px solid #ccc; text-decoration: none; margin: 5px;
+            display: inline-block; cursor: pointer;
+        }
+        .nav-link-btn:hover { background-color: #ffd8d8; }
+        /* LAYOUT: Estilo para las secciones principales */
+        .seccion-panel {
+            padding: 30px;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #eee;
+            clear: both; 
+        }
+    </style>
+</head>
+<body>
+
+    <h1 style="color: rgb(81, 141, 31); text-align: center; background-color: #b6d6a9; padding: 15px;">
+        Mi Mini-Panel de Películas de Navidad 
+    </h1>
+    <p style="text-align: center; margin-bottom: 20px;">
+        <a href="#Portada" class="nav-link-btn" style="background-color: #fa4545; color: rgb(255, 255, 255);" >Portada</a>
+        <a href="#Lista-de-favoritos" class="nav-link-btn" style="background-color: #fa4545; color: rgb(255, 255, 255);">Lista de favoritos</a>
+    </p>
+    <hr style="border: 1px solid #aa9a9a;">
+    
+    <div id="Portada" class="seccion-panel" style="background-color: #f5f7e6;text-align: center;">
+        
+        <h2>¡Bienvenidos a la Temporada Festiva!</h2>
+        <img src="https://i.pinimg.com/736x/1f/85/55/1f8555f6b89d1d2be0861704b6867ba2.jpg" 
+        style="display: block; margin: 15px auto; border: 5px solid #009940;border-style: dotted" 
+        alt="foto navideña">
+        
+        
+        <p style="text-align: center;">
+            Este es un ejercicio simple para practicar la navegación entre secciones.
+        </p>
+     
+        </iframe>
+        
+        <button onclick="window.location.href='#referencias-ortega';"
+                style="background-color: #60a557; color: rgb(255, 255, 255); padding: 10px; border: none; cursor: pointer;text-align: center; margin-bottom: 20px;">
+            Ver Bibliografía Clave
+        </button>
+    </div>
+
+    <hr>
+
+
+
+    <div id="referencias-ortega" class="seccion-panel" style="background-color: #f9f9f9;">
+
+        <h2 style="color: #d9534f;">Mis Películas Favoritas </h2>
+        
+        <ol>
+            <li>
+                 Solo en Casa (Home Alone)🎄
+            </li>
+            <li>
+                Qué Bello es Vivir (It's a Wonderful Life).🔔
+            </li>
+            <li>
+                El Grinch (How the Grinch Stole Christmas)⭐
+            </li>
+        </ol>
+                <a href="documentos/territorio_globalizacion.pdf" target="_blank">
+                    <strong style="color: rgb(219, 43, 51);">Descargar Guía Rapida (File Path)</strong>
+                </a>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,651 @@
+<?xml version="1.0"?>
+<!DOCTYPE direcciones [
+    <!ELEMENT direcciones (edificios+)>
+    <!ELEMENT edificios (direccion, n_planta+)>
+        <!ELEMENT direccion (#PCDATA)>
+        <!ELEMENT n_planta (numero, n_cuadrados, empleados)>
+            <!ELEMENT numero (#PCDATA)>
+            <!ELEMENT n_cuadrados (#PCDATA)>
+            <!ELEMENT empleados (empleado+)>
+                <!ELEMENT empleado (puesto, datosPersonales, extension)>
+                    <!ELEMENT puesto (#PCDATA)>
+                    <!ELEMENT datosPersonales (nombre, apellido, dni)>
+                        <!ELEMENT nombre (#PCDATA)>
+                        <!ELEMENT apellido (#PCDATA)>
+                        <!ELEMENT dni (#PCDATA)>
+                    <!ELEMENT extension (#PCDATA)>
+]>
+
+<direcciones>
+
+
+    <edificios id="1">
+        <direccion> Paseo de la Castellana, 81, Planta 15, 28046 Madrid</direccion>
+
+
+        <n_planta id="1">
+            <numero>766889932</numero>
+            <n_cuadrados> 9 </n_cuadrados>
+
+
+            <empleados>
+                <empleado id="1">
+
+
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                <empleado id="2">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                <empleado id="3">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                <empleado id="4">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                                <empleado id="5">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+            </empleados>
+
+
+        </n_planta>
+
+
+        <n_planta id="=2">
+            <numero>766889932</numero>
+            <n_cuadrados> 9 </n_cuadrados>
+
+
+            <empleados>
+                <empleado id="1">
+
+
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                <empleado id="2">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                <empleado id="3">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                <empleado id="4">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                                <empleado id="5">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+            </empleados>
+
+
+        </n_planta>
+
+
+        <n_planta id="3">
+            <numero>766889932</numero>
+            <n_cuadrados> 9 </n_cuadrados>
+
+
+            <empleados>
+                <empleado id="1">
+
+
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                <empleado id="2">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                <empleado id="3">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                <empleado id="4">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                                <empleado id="5">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+            </empleados>
+
+
+        </n_planta>
+
+
+    </edificios>
+
+
+    <edificios id="2">
+        <direccion> Paseo de la Castellana, 81, Planta 15, 28046 Madrid</direccion>
+
+
+        <n_planta id="1">
+            <numero>766889932</numero>
+            <n_cuadrados> 9 </n_cuadrados>
+
+
+            <empleados>
+                <empleado id="1">
+
+
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                <empleado id="2">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                <empleado id="3">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                <empleado id="4">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                                <empleado id="5">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+            </empleados>
+
+
+        </n_planta>
+
+
+        <n_planta id="=2">
+            <numero>766889932</numero>
+            <n_cuadrados> 9 </n_cuadrados>
+
+
+            <empleados>
+                <empleado id="1">
+
+
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                <empleado id="2">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                <empleado id="3">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                <empleado id="4">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                                <empleado id="5">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+            </empleados>
+
+
+        </n_planta>
+
+
+        <n_planta id="3">
+            <numero>766889932</numero>
+            <n_cuadrados> 9 </n_cuadrados>
+
+
+            <empleados>
+                <empleado id="1">
+
+
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                <empleado id="2">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                <empleado id="3">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                <empleado id="4">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                                <empleado id="5">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+            </empleados>
+
+
+        </n_planta>
+
+
+    </edificios>
+
+
+
+
+    <edificios id="3">
+        <direccion> Paseo de la Castellana, 81, Planta 15, 28046 Madrid</direccion>
+
+
+        <n_planta id="1">
+            <numero>766889932</numero>
+            <n_cuadrados> 9 </n_cuadrados>
+
+
+            <empleados>
+                <empleado id="1">
+
+
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                <empleado id="2">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                <empleado id="3">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                <empleado id="4">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                                <empleado id="5">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+            </empleados>
+
+
+        </n_planta>
+
+
+        <n_planta id="=2">
+            <numero>766889932</numero>
+            <n_cuadrados> 9 </n_cuadrados>
+
+
+            <empleados>
+                <empleado id="1">
+
+
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                <empleado id="2">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                <empleado id="3">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                <empleado id="4">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                                <empleado id="5">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+            </empleados>
+
+
+        </n_planta>
+
+
+        <n_planta id="3">
+            <numero>766889932</numero>
+            <n_cuadrados> 9 </n_cuadrados>
+
+
+            <empleados>
+                <empleado id="1">
+
+
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                <empleado id="2">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                <empleado id="3">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                <empleado id="4">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+
+
+                                <empleado id="5">
+                    <puesto>Recepcionista</puesto>
+                    <datosPersonales>
+                        <nombre>Ana</nombre>
+                        <apellido>García</apellido>
+                        <dni>12345678A</dni>
+                    </datosPersonales>
+                    <extension>101</extension>
+                </empleado>
+            </empleados>
+
+
+        </n_planta>
+
+
+    </edificios>
+
+
+   
+
+
+</direcciones>

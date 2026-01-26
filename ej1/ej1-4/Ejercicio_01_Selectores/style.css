@@ -1,0 +1,49 @@
+* { margin: 0; padding: 0; }
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+    line-height: 1.6;
+}
+#titulo-principal {
+    text-align: center;
+    color: #0056b3;
+    font-size: 2.5rem;
+}
+hr {
+    border: 1px solid #645f5f;
+}
+
+.contenido {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+}
+header{
+    text-align: center;
+}
+
+textorojo{
+    color: red;
+    
+}
+
+section.contenido h2 {
+    color: #333;
+    margin-bottom: 10px;
+}
+footer{
+    text-align: center;
+}
+
+margin1{margin-bottom: 20px;}
+
+.nota {
+    background-color: yellow;
+}
+
+h2 {
+background-color: rgb(218, 218, 218);;
+}

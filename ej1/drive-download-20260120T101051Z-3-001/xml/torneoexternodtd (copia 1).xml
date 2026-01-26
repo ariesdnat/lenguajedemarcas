@@ -1,0 +1,14 @@
+<?xml version="1.0"?>
+<!DOCTYPE torneo [
+<!ELEMENT torneo (fecha,partidos)>
+<!ELEMENT fecha (#PCDATA)>
+<!ATTLIST fecha id CDATA #REQUIRED>
+<!ATTLIST partido id CDATA #REQUIRED>
+<!ATTLIST jugador id CDATA #REQUIRED>
+<!ELEMENT partidos (partido+)>
+    <!ELEMENT partido (fecha,jugadores,resultado)>
+    <!ELEMENT jugadores (jugador+)>
+        <!ELEMENT jugador (#PCDATA)>
+    <!ELEMENT resultado (set+)>
+        <!ELEMENT set (#PCDATA)>
+]>

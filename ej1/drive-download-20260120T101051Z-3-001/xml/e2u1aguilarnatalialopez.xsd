@@ -1,0 +1,35 @@
+<?xml version="1.0" uncoding="UTF-8"?>
+<xs:shema xmlns:xs ="http://www.w3.org/2001/XMLSchema">
+
+	<xs:element name="revistaEldenRing">
+		<xs:complextype>
+			<xs:sequence>
+				
+				<xs:element name="guerrero">
+					<xs:complextype>
+						<xs:sequence>
+							<xs:element name="nombre"/>
+							<xs:element name="raza"/>
+							<xs:element name="halidades">
+								<xs:complextype/>
+									<xs:sequence>
+										<xs:element name="habilidad"/>
+									<xs:sequence/>
+									<xs:attribute name="magia" type="xs:string" use="required"/>
+									<xs:attribute name="nivel" type="xs:integer" use="required"/>
+								<xs:complextype/>
+						</xs:sequence>
+						
+						<xs:attribute name="codigo" type="xs:string" use="required"/>
+						<xs:attribute name="año" type="xs:string" use="required"/>
+						<xs:attribute name="tema" type="xs:string" use="required"/>
+						
+					</xs:complextype>
+				 </xs:element>
+			
+			</xs:sequence>
+			<xs:attribute name="edicion" type="xs:string" use="required"/>
+			<xs:attribute name="año" type="xs:string" use="required"/>
+			<xs:attribute name="tema" type="xs:string" use="required"/>
+		</xs:complextype>
+	</xs:element>

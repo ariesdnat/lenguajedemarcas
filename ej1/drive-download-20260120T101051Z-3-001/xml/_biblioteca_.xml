@@ -1,0 +1,30 @@
+<biblioteca>
+    <libro>
+        <titulo>libro1</titulo>
+        <autor>autor1</autor>
+        <ano>2011</ano>
+        <genero>infantil</genero>
+    </libro>
+
+    <libro>
+            <titulo>libro2</titulo>
+            <autor>autor2</autor>
+            <ano>2011</ano>
+            <genero>infantil</genero>
+            <idioma>ingles</idioma>
+    </libro>
+
+    <libro>
+            <titulo>libro3</titulo>
+            <autor>autor3</autor>
+            <ano>2011</ano>
+    </libro>
+
+    <libro>
+            <titulo>libro4</titulo>
+            <autor>autor4</autor>
+            <ano>2011</ano>
+            <genero>infantil</genero>
+            <idioma>ingles</idioma>
+    </libro>
+</biblioteca>

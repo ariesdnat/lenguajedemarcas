@@ -1,0 +1,188 @@
+<torneo>
+    <partidos>
+
+    <partido id="1">
+        <fecha>18-4-2025</fecha>
+
+        <jugadores> 
+            <jugador id="1">rafael nadal</jugador>
+            <jugador id="2">cristian broche</jugador>
+        </jugadores>
+
+        <resultado> 
+            <set id="1">6-4</set>
+            <set id="2">3-4</set>
+            <set id="3">8-7</set>
+        </resultado>
+
+    </partido>
+
+    <partido id="2">
+
+        <fecha>21-7-2025</fecha>
+
+        <jugadores> 
+            <jugador id="1">manuel limon</jugador>
+            <jugador id="2">alejandro pino</jugador>
+        </jugadores>
+
+        <resultado> 
+
+            <set id="1">5-4</set>
+            <set id="2">6-7</set>
+            <set id="3">2-7</set>
+
+        </resultado> 
+
+    </partido>
+
+    <partido id="3">
+
+        <fecha>20-7-2025</fecha>
+
+        <jugadores> 
+            <jugador id="1">Pete Sampras</jugador>
+            <jugador id="2">Jimmy Connors</jugador>
+        </jugadores>
+
+        <resultado> 
+
+            <set id="1">5-4</set>
+            <set id="2">6-7</set>
+            <set id="3">2-7</set>
+
+        </resultado> 
+
+    </partido>
+
+    <partido id="4">
+
+        <fecha>23-7-2025</fecha>
+
+        <jugadores> 
+            <jugador id="1">Novak Djokovic</jugador>
+            <jugador id="2">Roger Federer</jugador>
+        </jugadores>
+
+        <resultado> 
+
+            <set id="1">6-6</set>
+            <set id="2">9-6</set>
+            <set id="3">2-8</set>
+
+        </resultado> 
+
+    </partido>
+
+    <partido id="5">
+
+        <fecha>25-7-2025</fecha>
+
+        <jugadores> 
+            <jugador id="1">Carlos Alcaraz</jugador>
+            <jugador id="2">Jannik Sinner</jugador>
+        </jugadores>
+
+        <resultado> 
+
+            <set id="1">4-4</set>
+            <set id="2">7-9</set>
+            <set id="3">7-1</set>
+
+        </resultado> 
+
+
+    </partido>
+
+    <partido id="6">
+
+        <fecha>27-7-2025</fecha>
+
+        <jugadores> 
+            <jugador id="1">Taylor Fritzl</jugador>
+            <jugador id="2">Jack Draper</jugador>
+        </jugadores>
+
+        <resultado> 
+
+            <set id="1">7-6</set>
+            <set id="2">6-7</set>
+            <set id="3">7-5</set>
+
+        </resultado>
+
+    </partido>
+
+    <partido id="7">
+
+        <fecha>29-7-2025</fecha>
+
+        <jugadores> 
+            <jugador id="1">Carlos Alcaraz</jugador>
+            <jugador id="2">Jannik Sinner</jugador>
+        </jugadores>
+
+        <resultado> 
+
+            <set id="1">6-4</set>
+            <set id="2">3-6</set>
+            <set id="3">7-5</set>
+
+        </resultado>
+
+    </partido>
+
+    <partido id="8">
+
+        <fecha>31-7-2025</fecha>
+
+        <jugadores> 
+            <jugador id="1">Rafael Nadal</jugador>
+            <jugador id="2">Cristian Broche</jugador>
+        </jugadores>
+
+        <resultado> 
+
+            <set id="1">6-3</set>
+            <set id="2">6-4</set>
+            <set id="3">7-5</set>
+
+        </resultado>
+    </partido>
+
+    <partido id="9">
+
+        <fecha>2-8-2025</fecha>
+
+        <jugadores> 
+            <jugador id="1">Manuel Limon</jugador>
+            <jugador id="2">Alejandro Pino</jugador>
+        </jugadores>
+
+        <resultado> 
+            <set id="1">6-4</set>
+            <set id="2">7-5</set>
+            <set id="3">8-6</set>
+        </resultado>
+   
+    </partido>
+
+    <partido id="10">
+
+        <fecha>4-8-2025</fecha>
+
+        <jugadores> 
+            <jugador id="1">Pete Sampras</jugador>
+            <jugador id="2">Jimmy Connors</jugador>
+        </jugadores>
+
+        <resultado> 
+            <set id="1">6-4</set>
+            <set id="2">7-5</set>
+            <set id="3">8-6</set>
+        </resultado>
+        
+    </partido>
+
+    </partidos>
+</torneo>

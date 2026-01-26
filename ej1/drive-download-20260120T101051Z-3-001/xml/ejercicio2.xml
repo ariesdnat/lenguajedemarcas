@@ -1,0 +1,55 @@
+<?xml version="1.0"?>
+<!DOCTYPE pedido [
+<!ELEMENT pedido (cliente, productos, envio)>
+<!ATTLIST pedido codigo CDATA #REQUIRED>
+
+<!ELEMENT cliente (nombre, telefono, email)>
+<!ATTLIST cliente categoria (particular | empresa) "particular">
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT telefono (#PCDATA)>
+<!ELEMENT email (#PCDATA)>
+
+<!ELEMENT productos (producto+)>
+<!ELEMENT producto (nombreproducto, cantidad, precio)>
+<!ATTLIST producto id ID #REQUIRED tipo (hardware | software) #REQUIRED>
+<!ELEMENT cantidad (#PCDATA)>
+<!ELEMENT precio (#PCDATA)>
+<!ELEMENT nombreproducto (#PCDATA)>
+
+<!ELEMENT envio (direccion, ciudad, codigoPostal)>
+<!ATTLIST envio metodo (express | estandar) #REQUIRED>
+<!ELEMENT direccion (#PCDATA)>
+<!ELEMENT ciudad (#PCDATA)>
+<!ELEMENT codigoPostal (#PCDATA)>
+]>
+
+<pedido codigo="001">
+
+	<cliente categoria="empresa">
+		<nombre> pedro </nombre>
+		<telefono>999004455 </telefono>
+		<email>usuario@gmail.com </email>
+	</cliente>
+
+	<productos>
+		<producto id = "p1" tipo ="hardware " >
+			<nombreproducto>paco</nombreproducto>
+			<cantidad>3</cantidad>
+			<precio>40</precio>
+		</producto>
+		
+		<producto id = "p2" tipo ="software " >
+			<nombreproducto>paco</nombreproducto>
+			<cantidad>3</cantidad>
+			<precio>40</precio>
+		</producto>		
+	</productos>
+
+		
+	<envio metodo="express">
+		<direccion>calle rosales n5</direccion>
+		<ciudad>palma del rio</ciudad>
+		<codigoPostal>14508</codigoPostal>
+	</envio>
+	
+</pedido>

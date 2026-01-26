@@ -1,0 +1,208 @@
+<?xml version="1.0"?>
+<!DOCTYPE ex2> [
+<!ELEMENT ex2 (torneo+)>
+<!ELEMENT fecha (#PCDATA)>
+<!ATTLIST fecha id CDATA #REQUIRED>
+<!ATTLIST partido id CDATA #REQUIRED>
+<!ATTLIST jugador id CDATA #REQUIRED>
+<!ELEMENT partidos (partido+)>
+    <!ELEMENT partido (fecha,jugadores,resultado)>
+    <!ELEMENT jugadores (jugador+)>
+        <!ELEMENT jugador (#PCDATA)>
+    <!ELEMENT resultado (set+)>
+        <!ELEMENT set (#PCDATA)>
+<cluster>
+    <nodos>
+
+        <nodo id="1">
+            <nombre>nodo1</nombre>
+            <ip>192.168.1.1</ip>
+
+            <maquina_virtual id="1">
+
+                <nombre>VM2</nombre>
+                <sistema_operativo>Linux</sistema_operativo>
+
+                <red>
+                    <interfazred>eth0</interfazred>
+                    <direccion>192.168.1.2</direccion>
+                    <mascara>255.255.255.0</mascara>
+                </red>
+
+            </maquina_virtual>
+
+            <maquina_virtual id="2">
+
+                <nombre>VM1</nombre>
+                <sistema_operativo>Linux</sistema_operativo>
+
+                <red>
+                    <interfazred>eth0</interfazred>
+                    <direccion>192.168.1.3</direccion>
+                    <mascara>255.255.255.0</mascara>
+                </red>
+
+            </maquina_virtual>
+
+            <maquina_virtual id="3">
+                <nombre>VM2</nombre>
+                <sistema_operativo>Linux</sistema_operativo>
+
+                <red>
+                    <interfazred>eth0</interfazred>
+                    <direccion>192.168.1.4</direccion>
+                    <mascara>255.255.255.0</mascara>
+                </red>
+
+            </maquina_virtual>
+            
+        </nodo>
+
+        <nodo id="2">
+            
+            <nombre>nodo2</nombre>
+            <ip>192.168.1.5</ip>
+
+            <maquina_virtual id="1">
+
+                <nombre>VM1</nombre>
+                <sistema_operativo>Linux</sistema_operativo>
+
+                <red>
+                    <interfazred>eth0</interfazred>
+                    <direccion>192.168.1.6</direccion>
+                    <mascara>255.255.255.0</mascara>
+                </red>
+
+            </maquina_virtual>
+
+            <maquina_virtual id="2">
+
+                <nombre>VM2</nombre>
+                <sistema_operativo>Linux</sistema_operativo>
+
+                <red>
+                    <interfazred>eth0</interfazred>
+                    <direccion>192.168.1.7</direccion>
+                    <mascara>255.255.255.0</mascara>
+                </red>
+
+            </maquina_virtual>
+
+            <maquina_virtual id="3">
+                <nombre>VM3</nombre>
+                <sistema_operativo>Linux</sistema_operativo>
+
+                <red>
+                    <interfazred>eth0</interfazred>
+                    <direccion>192.168.1.8</direccion>
+                    <mascara>255.255.255.0</mascara>
+                </red>
+
+            </maquina_virtual>
+        </nodo>
+
+        <nodo id="3">
+            
+            <nombre>nodo3</nombre>
+            <ip>192.168.1.9</ip>
+
+            <maquina_virtual id="1">
+                <nombre>VM1</nombre>
+                <sistema_operativo>Linux</sistema_operativo>
+
+                <red>
+                    <interfazred>eth0</interfazred>
+                    <direccion>192.168.1.10</direccion>
+                    <mascara>255.255.255.0</mascara>
+                </red>
+
+            </maquina_virtual>
+
+            <maquina_virtual id="2">
+                <nombre>VM2</nombre>
+                <sistema_operativo>Linux</sistema_operativo>
+
+                <red>
+                    <interfazred>eth0</interfazred>
+                    <direccion>192.168.1.11</direccion>
+                    <mascara>255.255.255.0</mascara>
+                </red>
+
+            </maquina_virtual>
+
+            <maquina_virtual id="3">
+                <nombre>VM3</nombre>
+                <sistema_operativo>Linux</sistema_operativo>
+
+                <red>
+                    <interfazred>eth0</interfazred>
+                    <direccion>192.168.1.12</direccion>
+                    <mascara>255.255.255.0</mascara>
+                </red>
+
+            </maquina_virtual>
+        </nodo>
+
+        <nodo id="4">
+            
+            <nombre>nodo4</nombre>
+            <ip>192.168.1.13</ip>
+
+            <maquina_virtual id="1">
+                <nombre>VM1</nombre>
+                <sistema_operativo>Linux</sistema_operativo>
+
+                <red>
+                    <interfazred>eth0</interfazred>
+                    <direccion>192.168.1.14</direccion>
+                    <mascara>255.255.255.0</mascara>
+                </red>
+
+            </maquina_virtual>
+
+            <maquina_virtual id="2">
+                <nombre>VM2</nombre>
+                <sistema_operativo>Linux</sistema_operativo>
+
+                <red>
+                    <interfazred>eth0</interfazred>
+                    <direccion>192.168.1.15</direccion>
+                    <mascara>255.255.255.0</mascara>
+                </red>
+
+            </maquina_virtual>
+
+            <maquina_virtual id="3">
+                <nombre>VM3</nombre>
+                <sistema_operativo>Linux</sistema_operativo>
+
+                <red>
+                    <interfazred>eth0</interfazred>
+                    <direccion>192.168.1.16</direccion>
+                    <mascara>255.255.255.0</mascara>
+                </red>
+
+            </maquina_virtual>
+        </nodo>
+
+        <nodo id="5">
+            
+            <nombre>nodo5</nombre>
+            <ip>192.168.1.17</ip>
+
+            <maquina_virtual id="1">
+                <nombre>VM1</nombre>
+                <sistema_operativo>Linux</sistema_operativo>
+
+                <red>
+                    <interfazred>eth0</interfazred>
+                    <direccion>192.168.1.18</direccion>
+                    <mascara>255.255.255.0</mascara>
+                </red>
+
+            </maquina_virtual>
+        </nodo>
+
+    </nodos>
+</cluster>

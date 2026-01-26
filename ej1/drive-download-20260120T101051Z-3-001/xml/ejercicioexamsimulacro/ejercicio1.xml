@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="ejercicio1.xsd" type="application/xml" schematypens="http://www.w3.org/2001/XMLSchema"?>
+
+<!DOCTYPE empresa[
+<!ELEMENT empresa (departamento+)>
+<!ATTLIST empresa nombre CDATA #REQUIRED>
+<!ATTLIST empresa pais CDATA #REQUIRED>
+<!ELEMENT departamento (nombre,empleado+)>
+<!ATTLIST departamento id CDATA #REQUIRED>
+<!ELEMENT nombre (#PCDATA)>
+<!ELEMENT empleado (empleadonombre,edad,email,salario)>
+<!ATTLIST empleado id CDATA #REQUIRED>
+<!ATTLIST empleado tipo CDATA #REQUIRED>
+<!ELEMENT empleadonombre (#PCDATA)>
+<!ELEMENT edad (#PCDATA)>
+<!ELEMENT email (#PCDATA )>
+<!ELEMENT salario (#PCDATA )>
+<!ATTLIST salario moneda CDATA #REQUIRED>
+]>
+
+<empresa nombre="TechNova" pais="España">
+  <departamento id="D01">
+    <nombre>Desarrollo</nombre>
+    <empleado id="E100" tipo="fijo">
+      <empleadonombre>Lucía Martínez</empleadonombre>
+      <edad>29</edad>
+      <email>lucia.martinez@technova.es</email>
+      <salario moneda="EUR">28000</salario>
+    </empleado>
+    <empleado id="E101" tipo="temporal">
+      <empleadonombre>Javier Ramos</empleadonombre>
+      <edad>22</edad>
+      <email>javier.ramos@technova.es</email>
+      <salario moneda="EUR">18000</salario>
+    </empleado>
+  </departamento>
+  <departamento id="D02">
+    <nombre>Marketing</nombre>
+    <empleado id="E200" tipo="fijo">
+      <empleadonombre>Ana Torres</empleadonombre>
+      <edad>34</edad>
+      <email>ana.torres@technova.es</email>
+      <salario moneda="EUR">32000</salario>
+    </empleado>
+  </departamento>
+</empresa>

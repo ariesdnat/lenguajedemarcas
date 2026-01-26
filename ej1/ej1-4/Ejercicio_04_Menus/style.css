@@ -1,0 +1,30 @@
+.menu-horizontal ul {
+    list-style-type: none;
+    background-color: #333;
+    text-align: center;
+}
+.menu-horizontal li {
+    display: inline-block;
+}
+.menu-horizontal li a:hover {
+    background-color: #111;
+    color: #ffd700;
+}
+.boton{
+    width: 150px;
+    height: 150px;  
+}
+
+.boton-primario{
+    background-color: rgb(36, 172, 172);
+    color: rgb(183, 188, 192);
+    border-color: #111;
+    border-radius: 2px;
+}
+
+.boton-secundario{
+    background-color: rgb(247, 247, 247);
+    color: rgb(0, 0, 0);
+    border-color: #111;
+    border-radius: 2px;
+}

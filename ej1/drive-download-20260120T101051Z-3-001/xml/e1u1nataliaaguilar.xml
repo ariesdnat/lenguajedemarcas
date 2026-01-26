@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<? xml-model href=" " type="aplication/xml" schematypens="http://www.w3.org/2001/XMLShema"?>
+
+<[!DOCTYPE convocatoria
+<!ELEMENT convocatoria (asignatura,profesor,matriculas+)>
+<!ATTLIST  convocatoria codigoconvocatoria (#PCDATA) >
+<!ATTLIST  convocatoria año (#PCDATA) >
+<!ATTLIST  convocatoria semestre (1|2) >
+
+<!ELEMENT asignatura (#PCDATA)>
+<!ATTLIST   asignatura codigo (#PCDATA)>
+<!ATTLIST   asignatura creditos  (#CDATA)>
+<!ATTLIST   asignatura modalidad  (obligatoria|optativa|transversal) obligatoria >
+
+<!ELEMENT profesor (nombreprofesor,apellidosprofesor)>
+<!ATTLIST  profesor creditos  (#CDATA)>
+<!ELEMENT nombreprofesor, (#PCDATA) #REQUIRED>
+<!ELEMENT apellidosprofesor (#PCDATA) #REQUIRED>
+
+<!ELEMENT matriculas (matricula+)>
+<!ELEMENT matricula (estudiante,nota_final,observaciones)>
+
+]>
+
+<convocatoria codigoconvocatoria="M001" anio="2025" semestre="1">
+
+	<asignatura codigoasignatura="S003" creditos="10" modalidad="obligatoria">Lenguaje de marca</asignatura>
+	
+	<profesor dni="F737484" correo="a@gmail.com">
+		<nombreprofesor> Pepe </nombreprofesor>
+		<apellidosprofesor> Rodriguez Pino </apellidosprofesor>
+	</profesor>
+	
+	<matriculas>
+		<matricula expediente="hayw" asistencia="regular">
+		
+			<estudiante dni="G75769" becado="si"> 
+				<nombreestudiante>Kiko</nombreestudiante>
+				<apellidosestudiante>Kiko</apellidosestudiante>
+			</estudiante >
+			
+			<nota_final> 6 </nota_final>
+			<observaciones > Falta mucho </observaciones >
+		</matricula>
+	</matriculas>
+	
+</convocatoria>
+
+
